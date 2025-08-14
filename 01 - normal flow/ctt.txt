@@ -1,0 +1,14 @@
+NORMAL FLOW
+- Normal Flow adalah bagaimana Web Browser menampilkan tata letak halaman HTML secara default, ketika kita tidak mengubah apapun pada tata letak nya
+- Secara default, jika kita tidak menambahkan layout CSS sama sekali, maka Web Browser akan menampilkan halaman Web dalam Normal Flow
+- Biasanya setiap Web Browser hampir memiliki Normal Flow yang sama
+
+URUTAN KOMPONEN HTML
+- Secara default, Web Browser akan menampilkan urutan sesuai dengan posisi kode HTML yang dibuat
+- Walaupun kita tambahkan Style menggunakan CSS pada komponen HTML nya, tetap saja, urutan nya secara default akan mengikuti urutan sesuai kode HTML yang kita buat
+
+KENAPA TIDAK CUKUP DENGAN NORMAL FLOW?
+- Untuk membuat halaman yang menarik, kadang butuh tata letak yang tidak bisa sesuai dengan Normal Flow
+- Kadang kita butuh meletakkan beberapa posisi komponen ditempat yang kita inginkan, sehingga tidak bisa jika mengikuti aturan Normal Flow
+- Contoh jika kita buka website www.programmerzamannow.com 
+- Maka kita bisa lihat bahwa tata letak komponen tidak ditampilkan secara Normal Flow
