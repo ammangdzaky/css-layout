@@ -1,0 +1,26 @@
+FLEX ITEMS
+- Komponen yang terdapat di dalam Flex Container (anak langsung yah), kita sebut dengan nama Flex Item
+- Selain melakukan pengaturan ke Flex Container, kita juga bisa melakukan pengaturan ke Flex Item
+
+ORDER
+- Secara default urutan Flex Item akan ditampilkan sesuai dengan urutan kode HTML yang dibuat
+- Namun, jika kita ingin mengubah urutan ditampilkannya, kita bisa menggunakan atribut order
+- https://developer.mozilla.org/en-US/docs/Web/CSS/order 
+
+FLEX GROW
+- Atribut flex-grow mendefinisikan kemampuan item fleksibel untuk berkembang jika diperlukan. 
+- Atribut flex-grow menerima nilai yang berfungsi sebagai proporsi dari total. 
+- Ini menentukan jumlah ruang yang tersedia di dalam wadah fleksibel yang harus digunakan oleh item tersebut.
+- Misal kita punya 5 Flex Item, dimana total dari 5 Flex Item tersebut memiliki jumlah flex-grow 20, artinya per 1 grow adalah 100% / 20 = 5%
+- Sehingga Flex Item yang memiliki nilai flex-grow 2 artinya memiliki ruang sebesar 10%
+- https://developer.mozilla.org/en-US/docs/Web/CSS/flex-grow 
+
+FLEX SHRINK
+- Jika flex-grow merupakan kemampuan untuk Flex Item untuk berkembang, maka atribut flex-shrink untuk menyusut ketika dibutuhkan
+- Biasanya kemampuan untuk menyusut dibutuhkan ketika memang ukuran halaman tidak cukup, dan kita bisa mengatur nilai factor dari penyusutannya antar Flex Item, sama seperti flex-grow
+- https://developer.mozilla.org/en-US/docs/Web/CSS/flex-shrink 
+
+FLEX BASIS
+- Atribut flex-basis digunakan untuk membuat Flex Item mengambil ruang sebesar yang ditentukan, atau jika ruangan tidak tersedia, ambil semampunya
+- Jika kita menggunakan flex-shrink : 0, maka akan dipastikan bahwa Flex Item akan mengambil sejumlah flex-basis, walaupun ukuran layar tidak mencukupi
+- https://developer.mozilla.org/en-US/docs/Web/CSS/flex-basis 

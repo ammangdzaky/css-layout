@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+        }
+        .small, .large {
+            background-color: aqua;
+            padding: 10px;
+            margin: 10px;
+            border: 2px solid black;
+        }
+        .small {
+            flex-shrink: 2;
+        }
+        .large {
+            flex-shrink: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere animi, quaerat voluptatem architecto delectus accusantium iure? Eos, optio dolorum recusandae velit eveniet eius tenetur nobis illum facere vel sed totam!</div>
+        <div class="large">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere animi, quaerat voluptatem architecto delectus accusantium iure? Eos, optio dolorum recusandae velit eveniet eius tenetur nobis illum facere vel sed totam!</div>
+        <div class="small">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere animi, quaerat voluptatem architecto delectus accusantium iure? Eos, optio dolorum recusandae velit eveniet eius tenetur nobis illum facere vel sed totam!</div>
+    </div>
+</body>
+</html>
