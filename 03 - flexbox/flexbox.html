@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            counter-set: judul 0;
+            display: flex;
+            flex-wrap: wrap;
+            /* flex-direction: row-reverse; */
+        }
+        .content {
+            width: 300px;
+            background-color: aqua;
+            padding: 10px;
+            margin: 10px;
+            border: 2px solid black;
+        }
+        h3 {
+            counter-increment: judul 1;
+        }
+        h3::after {
+            content: " " counter(judul);
+        }
+    </style>
+</head>
+<body>
+    <h1>Flex Box</h1>
+
+    <div class="container">
+        <div class="content">
+            <h3>Konten</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero odio temporibus non. Soluta architecto a commodi amet possimus quia, minima voluptate tenetur ad ipsum eveniet inventore aliquam dicta repellendus minus.</p>
+        </div>
+        <div class="content">
+            <h3>Konten</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero odio temporibus non. Soluta architecto a commodi amet possimus quia, minima voluptate tenetur ad ipsum eveniet inventore aliquam dicta repellendus minus.</p>
+        </div>
+        <div class="content">
+            <h3>Konten</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero odio temporibus non. Soluta architecto a commodi amet possimus quia, minima voluptate tenetur ad ipsum eveniet inventore aliquam dicta repellendus minus.</p>
+        </div>
+        <div class="content">
+            <h3>Konten</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero odio temporibus non. Soluta architecto a commodi amet possimus quia, minima voluptate tenetur ad ipsum eveniet inventore aliquam dicta repellendus minus.</p>
+        </div>
+        <div class="content">
+            <h3>Konten</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero odio temporibus non. Soluta architecto a commodi amet possimus quia, minima voluptate tenetur ad ipsum eveniet inventore aliquam dicta repellendus minus.</p>
+        </div>
+        <div class="content">
+            <h3>Konten</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero odio temporibus non. Soluta architecto a commodi amet possimus quia, minima voluptate tenetur ad ipsum eveniet inventore aliquam dicta repellendus minus.</p>
+        </div>
+    </div>
+</body>
+</html>
