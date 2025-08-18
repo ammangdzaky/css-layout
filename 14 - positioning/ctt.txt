@@ -1,0 +1,41 @@
+POSITIONING
+- Positioning memungkinkan kita meletakkan posisi elemen di tempat yang tidak sesuai dengan Normal Flow
+- Misal meletakkan elemen di atas elemen lain, atau meletakkan elemen di posisi yang selalu sama di Viewport browser
+- Untuk mengubah posisi elemen, kita bisa menggunakan atribut position
+- https://developer.mozilla.org/en-US/docs/Web/CSS/position 
+- Secara default, position bernilai static, artinya dia akan ditempatkan sesuai dengan Normal Flow
+
+TOP, BOTTOM, LEFT, dan RIGHT
+- Jika kita ubah atribut position dari default value-nya, kita bisa mengatur elemen menggunakan atribut top, bottom, left dan right
+- https://developer.mozilla.org/en-US/docs/Web/CSS/top
+- https://developer.mozilla.org/en-US/docs/Web/CSS/bottom
+- https://developer.mozilla.org/en-US/docs/Web/CSS/left
+- https://developer.mozilla.org/en-US/docs/Web/CSS/right
+
+RELATIVE POSITIONING
+- Relative positioning adalah posisi mirip seperti static positioning, dimana element akan ditempatkan sesuai Normal Flow.
+- Namun setelah ditempatkan, kita bisa mengubah posisi elemen.
+- Pada static positioning, mengubah posisi tidak akan berdampak apapun
+
+ABSOLUTE POSITIONING
+- Absolute positioning adalah menghapus elemen dari Normal Flow, bahkan tidak ada space yang digunakan sama sekali
+- Posisi awal untuk elemen absolute adalah relative ke posisi terdekat dengan elemen sebelumnya, atau jika tidak ada, berarti di awal block element parent nya
+- Jika elemen absolute tidak memiliki parent, maka parent nya adalah html
+
+Z-INDEX
+- Saat kita menggunakan Relative dan Absolute Positioning, yang mulai mengganggu adalah elemen akan saling bertumpuk
+- Secara default saat menggunakan relative dan absolute, maka posisi akan diatas element yang static, tapi bagaimana jika ternyata kita ingin mengubah posisi tumpukan?
+- Untuk mengubah posisi tumpukan elemen, kita bisa menggunakan atribut z-index, yang secara default bernilai auto atau 0
+- Semakin tinggi nilai z-index, artinya posisi akan semakin diatas
+- https://developer.mozilla.org/en-US/docs/Web/CSS/z-index 
+
+FIXED POSITIONING
+- Fixed positioning adalah menghapus elemen dari Normal Flow, bahkan tidak ada space yang digunakan sama sekali, jadi sama seperti Absolute positioning
+- Posisi awal untuk elemen absolute adalah relative ke posisi terdekat dengan elemen sebelumnya, atau jika tidak ada, berarti di awal block element parent nya
+- Namun yang membedakan dari Absolute adalah, perubahan posisi pada element fixed, dia akan relative ke viewport (halaman web yang terlihat)
+- Oleh karena itu, jika halaman web kita scroll, maka elemen fixed akan diam ditempat, dan tidak akan mengikuti scroll
+
+STICKY POSITIONING
+- Sticky positioning adalah gabungan antara relative dan fixed position
+- Sticky positioning akan menampilkan elemen seperti relative positioning, yang artinya dalam Normal Flow, namun ketika elemen di scroll dalam ambang batas yang sudah disesuaikan, maka otomatis akan menjadi fixed positioning
+

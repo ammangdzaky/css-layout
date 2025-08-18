@@ -1,0 +1,13 @@
+MULTIPLE COLUMN
+Multiple column layout adalah cara untuk membuat tata letak seperti kolom dalam koran
+Cara untuk membuat column adalah dengan menggunakan attribute column-count
+https://developer.mozilla.org/en-US/docs/Web/CSS/column-count 
+Atau jika kita ingin menentukan lebar kolom, tanpa peduli jumlah kolom yang akan dibuat, kita bisa gunakan atribut column-width
+https://developer.mozilla.org/en-US/docs/Web/CSS/column-width 
+
+COLUMN STYLE
+Kita juga bisa mengubah Style untuk Column
+Atribut column-gap untuk mengatur jarak Column
+https://developer.mozilla.org/en-US/docs/Web/CSS/column-gap
+Atribut column-rule untuk mengatur border dari Column
+https://developer.mozilla.org/en-US/docs/Web/CSS/column-rule 
