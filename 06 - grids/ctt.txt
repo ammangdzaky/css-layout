@@ -1,0 +1,9 @@
+GRID
+- Grid Layout adalah sistem tata letak berbasis grid dua dimensi
+- Flexbox adalah Layout yang bagus, tapi hanya satu arah, dan cocok pada kasus tertentu
+- Grid Layout adalah fitur CSS yang dibuat untuk mengatasi permasalahan tata letak yang kompleks
+
+GRID COUNTAINER
+- Untuk membuat Grid Container, kita bisa menggunakan atribut display dengan nilai grid
+- Tidak seperti Flexbox, saat menggunakan Grid Container, secara default akan terdapat satu kolom, sehingga tampilan awal mungkin tidak akan berbeda dengan Normal Flow
+

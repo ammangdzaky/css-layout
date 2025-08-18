@@ -1,0 +1,23 @@
+GRID ITEMS
+- Komponen Children langsung dari Grid Container kita sebut dengan Grid Item
+- Ada banyak hal yang bisa kita lakukan di Grid Item, seperti memilih kolom, baris atau area
+
+GRID ITEM START DAN END
+- Grid Item bisa ditentukan mau mulai dari kolom atau baris berapa
+- Bahkan, untuk mempermudah, ketika membuat row template dan column template, kita bisa memberi nama sehingga mudah digunakan
+- https://developer.mozilla.org/en-US/docs/Web/CSS/grid-column-start
+- https://developer.mozilla.org/en-US/docs/Web/CSS/grid-column-end
+- https://developer.mozilla.org/en-US/docs/Web/CSS/grid-row-start 
+- https://developer.mozilla.org/en-US/docs/Web/CSS/grid-row-end 
+
+GRID LINE NAME
+- Sebelum kita praktek tentang Grid Start dan End, kadang ada baiknya kita membuat nama untuk Grid Line saat membuat Grid Template
+- Kita bisa buat Grid Line dengan menggunakan [namaline]
+
+GRID AREA
+- Saat kita membuat Grid, kita bisa membuat Grid Area dengan menentukan nama dari Grid Area tersebut
+- Untuk membuat Grid Area, kita bisa menggunakan atribut grid-template-areas
+- https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-areas
+- Dan untuk menentukan Grid Item muncul di area mana, kita bisa gunakan atribut grid-area
+- https://developer.mozilla.org/en-US/docs/Web/CSS/grid-area 
+- Penggunaan Grid Area lebih mudah dibanding Grid Item Start dan End

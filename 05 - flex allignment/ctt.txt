@@ -1,0 +1,23 @@
+FLEX ALLIGNMENT
+- Flex Item yang terdapat di dalam Flex Container, bisa kita rapikan atau selaraskan dengan beberapa atribut
+
+JUSTIFY CONTENT
+- Saat kita menggunakan Flexbox, kita bisa menggunakan atribut justify-content menentukan bagaimana Web Browser menentukan jarak antar Flex Item
+- Ada banyak nilai yang bisa kita gunakan dalam justify-content, seperti yang terlihat di gambar
+- https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content 
+
+ALIGN ITEMS
+- Atribut align-items bisa digunakan untuk perataan Flex Item secara cross-axis
+- https://developer.mozilla.org/en-US/docs/Web/CSS/align-items 
+
+ALIGN CONTENT
+- Atribut align-content digunakan agar menyelaraskan Flex Item seperti justify-content
+- Namun pada align-content, ini hanya bisa dilakukan jika menggunakan flex-wrap dengan nilai wrap atau wrap-reverse
+- https://developer.mozilla.org/en-US/docs/Web/CSS/align-content 
+
+GAP
+- Sebelumnya, untuk menambahkan gap (jarak) antar Flex Item, kita biasanya menggunakan margin
+- Saat menggunakan Flexbox, lebih baik gunakan Gap untuk menentukan jarak dalam row (baris) atau column (kolom)
+- https://developer.mozilla.org/en-US/docs/Web/CSS/gap
+- https://developer.mozilla.org/en-US/docs/Web/CSS/row-gap
+- https://developer.mozilla.org/en-US/docs/Web/CSS/column-gap 

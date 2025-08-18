@@ -1,0 +1,36 @@
+GRID ALLIGNMENT
+- Grid juga sama seperti Flexbox, kita bisa lakukan penyelarasan seperti layaknya di Flexbox
+- Salah satu perbedaanya, dalam Grid, kita bisa melakukan penyelarasan Seluruh Grid Cell, atau hanya untuk satu Grid Cell saja
+
+JUSTIFY CONTENT
+- Saat kita menggunakan Grid, kita bisa menggunakan atribut justify-content menentukan bagaimana Web Browser menentukan jarak antar Grid Column
+- Ada banyak nilai yang bisa kita gunakan dalam justify-content, seperti yang terlihat di gambar
+- https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content 
+
+ALIGN CONTENT
+- Atribut align-content digunakan agar menyelaraskan Grid Row seperti justify-content
+- https://developer.mozilla.org/en-US/docs/Web/CSS/align-content 
+
+JUSTIFY ITEMS
+- Justify Content akan melakukan penyelarasan seluruh Grid Item beserta Grid Line, namun pada Justify Items, penyelasan hanya dilakukan di level Grid Item di dalam Grid Cell, tanpa mengubah posisi Grid Line
+- https://developer.mozilla.org/en-US/docs/Web/CSS/justify-items 
+
+ALIGN ITEMS
+- Align Items akan melakukan penyelarasan di level Grid Cell
+- https://developer.mozilla.org/en-US/docs/Web/CSS/align-items 
+
+JUSTIFY DAN ALIGN SELF
+- Sebelumnya untuk Justify Content / Items dan Align Content / Items, akan berdampak ke semua Grid Item
+- Namun jika kita ingin membuat Justify dan Align hanya untuk salah satu Grid Item, kita bisa menggunakan Justify dan Align Self
+- https://developer.mozilla.org/en-US/docs/Web/CSS/justify-self
+- https://developer.mozilla.org/en-US/docs/Web/CSS/align-self 
+
+GAP
+- Gap, selain digunakan di Flexbox, juga bisa digunakan di Grid
+- Tujuannya juga sama, untuk menambah jarak antar Grid Cell
+- https://developer.mozilla.org/en-US/docs/Web/CSS/gap
+- https://developer.mozilla.org/en-US/docs/Web/CSS/row-gap
+- https://developer.mozilla.org/en-US/docs/Web/CSS/column-gap 
+
+CTT
+- intinya, jika content (misal justify content), maka grid linennya akan berubah, dan jika items maka grid linennya tidak berubah, tetapi haanya kontennya yang digeser

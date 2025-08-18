@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: [cline1] 100px [cline2] auto [cline3] 100px [cline4];
+            grid-template-rows: [rline1] 50px [rline2] auto [rline3] 50px [rline4];
+        }
+        .header {
+            background-color: aqua;
+            border: 2px solid black;
+            grid-row-start: rline1;
+            grid-row-end: rline2;
+            grid-column-start: cline1;
+            grid-column-end: cline4;
+        }
+        .content {
+            background-color: salmon;
+            border: 2px solid black;
+            grid-row-start: rline2;
+            grid-row-end: rline3;
+            grid-column-start: cline2;
+            grid-column-end: cline3;
+        }
+        .footer {
+            background-color: azure;
+            border: 2px solid black;
+            grid-row-start: rline3;
+            grid-row-end: rline4;
+            grid-column-start: cline1;
+            grid-column-end: cline4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <p>Abdurrahman Dzaky Safrullah</p>
+        </div>
+        <div class="content">
+            <h1>Judul</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque consequuntur reprehenderit illum vitae accusamus dolorem neque porro amet. Repudiandae voluptatum, nihil ratione incidunt beatae ullam quibusdam laboriosam. Est, laudantium corrupti.</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut, laborum corporis architecto eum debitis a ea perspiciatis, atque dolor consequuntur dolorum libero corrupti necessitatibus aliquam ad quas aut et velit.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit officia quae sequi dolor nulla optio beatae pariatur quisquam assumenda nesciunt aliquid tenetur atque, commodi consectetur nisi odio? Minus, iusto praesentium.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit officia quae sequi dolor nulla optio beatae pariatur quisquam assumenda nesciunt aliquid tenetur atque, commodi consectetur nisi odio? Minus, iusto praesentium.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit officia quae sequi dolor nulla optio beatae pariatur quisquam assumenda nesciunt aliquid tenetur atque, commodi consectetur nisi odio? Minus, iusto praesentium.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit officia quae sequi dolor nulla optio beatae pariatur quisquam assumenda nesciunt aliquid tenetur atque, commodi consectetur nisi odio? Minus, iusto praesentium.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit officia quae sequi dolor nulla optio beatae pariatur quisquam assumenda nesciunt aliquid tenetur atque, commodi consectetur nisi odio? Minus, iusto praesentium.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit officia quae sequi dolor nulla optio beatae pariatur quisquam assumenda nesciunt aliquid tenetur atque, commodi consectetur nisi odio? Minus, iusto praesentium.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit officia quae sequi dolor nulla optio beatae pariatur quisquam assumenda nesciunt aliquid tenetur atque, commodi consectetur nisi odio? Minus, iusto praesentium.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit officia quae sequi dolor nulla optio beatae pariatur quisquam assumenda nesciunt aliquid tenetur atque, commodi consectetur nisi odio? Minus, iusto praesentium.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit officia quae sequi dolor nulla optio beatae pariatur quisquam assumenda nesciunt aliquid tenetur atque, commodi consectetur nisi odio? Minus, iusto praesentium.</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit officia quae sequi dolor nulla optio beatae pariatur quisquam assumenda nesciunt aliquid tenetur atque, commodi consectetur nisi odio? Minus, iusto praesentium.</p>
+        </div>
+        <div class="footer">
+            <p>develop with love by <a href="#">ammang</a></p>
+        </div>
+    </div>
+</body>
+</html>

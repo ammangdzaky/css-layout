@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: auto auto auto;
+            grid-template-rows: 100px 100px 100px;
+            background-color: aqua;
+            border: 2px solid black;
+            justify-items: center;
+            align-items: center;
+        }
+        .content {
+            background-color: salmon;
+            border: 2px solid black;
+            text-align: center;
+            padding: 10px;
+        }
+        .content1 {
+            align-self: start;
+            justify-self: start;
+        }
+        .content2 {
+            align-self: flex-start;
+            justify-self: center;
+        }
+        .content3 {
+            align-self: flex-end;
+            justify-self: start;
+        }
+        .content9 {
+            align-self: flex-end;
+            justify-self: flex-end;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content content1">1</div>
+        <div class="content content2">2</div>
+        <div class="content content3">3</div>
+        <div class="content">4</div>
+        <div class="content">5</div>
+        <div class="content">6</div>
+        <div class="content">7</div>
+        <div class="content">8</div>
+        <div class="content content9">9</div>
+    </div>
+</body>
+</html>

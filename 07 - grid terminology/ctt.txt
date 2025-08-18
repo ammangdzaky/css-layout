@@ -1,0 +1,21 @@
+GRID TERMINOLOGY
+- Sebelum kita lanjut tentang Grid Container, kita akan bahas dulu tentang Grid Terminology, agar tidak bingung di materi selanjutnya
+- Seperti yang sudah kita tahu, bentuk dari Grid itu mirip seperti tabel
+
+GRID CONTAINER
+Komponent yang menggunakan display: grid, kita sebut dengan Grid Container
+
+GRID ITEM
+Komponen Children dari Grid Container kita sebut dengan nama Grid Item
+
+GRID LINE
+Garis pemisah dalam grid baik itu yang vertical atau horizontal, kita sebut dengan Grid Line
+
+GRID CELL
+Area yang terdapat didalam kolom dan baris yang dipisah oleh Grid Line, kita sebut dengan Grid Cell
+
+GRID TRACK
+Bagian antara dua Grid Line, atau bisa dibilang baris, kita sebut dengan Grid Track
+
+GRID AREA
+Total area dari beberapa Grid Cell, kita sebut dengan Grid Area
