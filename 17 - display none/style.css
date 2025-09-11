@@ -1,0 +1,68 @@
+@media all {
+    .container {
+        display: grid;
+        gap: 10px;
+    }
+    h1 {
+        text-align: center;
+    }
+    .content {
+        background-color: salmon;
+        border: 2px solid black;
+        text-align: center;
+    }
+
+    /* disini kita mula edit menu */
+
+    .menu {
+        display: inline-block;
+    }
+
+    .menu-button {
+        color: black;
+        background-color: aqua;
+        padding: 15px;
+        cursor: pointer;
+    }
+
+    .menu-list {
+        background-color: aqua;
+        z-index: 1;
+        border: 2px solid black;
+        display: none;
+        position: absolute;
+    }
+
+    .menu-list a {
+        text-decoration: none;
+        padding: 10px;
+        color: black;
+        display: block;
+    }
+    .menu-list a:hover {
+        background-color: salmon;
+    }
+
+    .menu-button:hover {
+        background-color: salmon;
+    }
+
+    .menu:hover .menu-list {
+        display: block;
+    }
+    /* .menu-button:hover + .menu-list {
+        display: block;
+    } */
+}
+
+@media screen and (min-width: 10px) and (man-width: 650px) {
+    .container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+@media screen and (min-width: 650px) {
+    .container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

@@ -1,0 +1,13 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+}
+h1 {
+    text-align: center;
+}
+.content {
+    background-color: salmon;
+    border: 2px solid black;
+    text-align: center;
+    padding: 10px;
+}

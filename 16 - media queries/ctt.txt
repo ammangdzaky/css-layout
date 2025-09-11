@@ -1,0 +1,28 @@
+MEDIA QUERIES
+- Media Queries adalah fitur di CSS yang bisa digunakan untuk memodifikasi tampilan web sesuai dengan kondisi Device, Web Browser atau System Setting milik pengguna
+- Seperti yang kita tahu, saat membuat web, pastinya kita tahu bahwa perangkat pengguna pasti berbeda-beda, ada yang membuat web kita dari Smartphone, Laptop, Komputer, bahkan ukuran layarnya bisa berbeda-beda
+- Oleh karena itu kadang mungkin kita ingin mengubah tampilan sesuai dengan kondisi perangkat pengguna
+
+MENGGUNAKAN MEDIA QUERIES
+- Untuk menggunakan Media Queries, kita bisa lakukan di HTML ketika menggunakan file CSS yang berbeda (ketika layarnya besar saya mau pakai file css yang ini misalnya)
+- Atau bisa langsung menggunakan @media di file CSS yang kita buat
+- Kita akan coba praktekan dua-dua nya
+- https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries 
+
+@media
+- Selain menggunakan Media Query di HTML, kita juga bisa langsung menggunakan Media Query di file CSS menggunakan at-rule @media
+- At-rule @media memiliki aturan penulisan seperti berikut :
+
+@media MediaType Operator MediaFeature Operator MediaFeature
+
+
+@media RULE
+- Untuk Media Type, kita bisa lihat disini untuk daftar yang tersedia :https://www.w3.org/TR/CSS21/media.html 
+- Dan untuk Media Feature, kita bisa melihat disini untuk daftar yang tersedia :https://web.dev/learn/design/media-features
+- Dan untuk Operator terdapat tiga pilihan :
+    - and untuk kombinasi beberapa media feature, dan semua media feature wajib terpenuhi
+    - or, menggunakan , (koma), untuk kombinasi beberapa media feature yang hanya wajib salah satunya
+    - not untuk menyatakan tidak boleh memenuhi aturan media feature yang ditentukan
+
+REFERENSI
+- Berikut contoh Media Feature untuk ukuran-ukuran layar dan perangkat yang banyak digunakan : https://www.w3schools.com/css/css_rwd_mediaqueries.asp 
